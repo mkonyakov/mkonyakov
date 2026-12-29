@@ -2,7 +2,7 @@
 
 **Fullstack & Mobile разработчик · InfoSec** · Москва
 
-Создаю быстрые сайты без тяжёлых конструкторов, мобильные приложения (Android / React Native), Telegram Mini Apps и лёгкие собственные CRM-системы с соблюдением 152-ФЗ. Особое внимание уделяю скорости загрузки, минимальному весу продуктов и безопасности архитектуры (OWASP, харденинг, безкуковая аналитика).
+Создаю быстрые сайты без тяжёлых конструкторов, мобильные приложения (Android / React Native), Telegram Mini Apps и лёгкие собственные CRM-системы с соблюдением 152-ФЗ. Особое внимание уделяю скорости загрузки, минимальному весу продуктов и информационной безопасности (OWASP, харденинг, безкуковая аналитика).
 
 - Сайт и живые прототипы: [mkonyakov.ru](https://mkonyakov.ru/)
 - Telegram: [@mkonyakov](https://t.me/mkonyakov)
@@ -15,7 +15,7 @@
 
 - **Web & Telegram Mini Apps:** чистый HTML/CSS/JS без раздутых бандлов, быстрая загрузка на мобильном 4G (`< 0,2 с`), интеграции с YCLIENTS, Altegio, amoCRM, Bitrix24, ЮKassa и СБП.
 - **Mobile:** нативный Android (Java, Health Connect, ИИ-интеграции) и кроссплатформенный React Native (в том числе BLE-устройства).
-- **Backend & AppSec:** Python, Node.js, SQLite / PostgreSQL, Linux, Caddy, защита по OWASP Top 10, строгий CSP и хранение данных в РФ по 152-ФЗ.
+- **Backend & InfoSec:** Python, Node.js, SQLite / PostgreSQL, Linux, Caddy, защита по OWASP Top 10, строгий CSP и хранение данных в РФ по 152-ФЗ.
 
 ---
 
